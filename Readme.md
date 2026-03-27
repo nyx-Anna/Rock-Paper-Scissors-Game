@@ -19,7 +19,7 @@ A simple and fun Rock Paper Scissors game built using HTML, CSS, and JavaScript.
 
 # Live Demo
 
-(Add your GitHub Pages link here after deployment)
+https://nyx-anna.github.io/Rock-Paper-Scissors-Game/
 
 # Made with love 💜
 
